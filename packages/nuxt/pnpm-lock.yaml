@@ -25,8 +25,8 @@ importers:
         specifier: ^24.19.4 || ^26.6.11
         version: 26.6.11
       '@vesperjs/shared':
-        specifier: 0.16.0
-        version: 0.16.0(@vue/reactivity@3.5.46)
+        specifier: 0.17.0
+        version: 0.17.0(@vue/reactivity@3.5.46)
       eslint:
         specifier: ^10.16.0
         version: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
@@ -2042,10 +2042,10 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@vesperjs/shared@0.16.0':
-    resolution: {integrity: sha512-chOUCgaNV1oduL39hT/K1LnFjz7Q698sYMg7qe1SkJluUDAbPPv1jPvQwiaakcg2qmHkaJC9mc4bOpmd0Q6sRA==}
+  '@vesperjs/shared@0.17.0':
+    resolution: {integrity: sha512-Ggx9CtRhX7i1MjJwZHfQ6FVtSWABvsL4F59n2XTmPK3cYL4gpC90pB6h3eK4Vy3TXARLaEXGUfKHRMhzXqMuNQ==}
     peerDependencies:
-      '@vue/reactivity': ^3.5.44 || ^3.6.0-rc.14
+      '@vue/reactivity': ^3.5.46 || ^3.6.0-rc.17
 
   '@vitejs/devtools-kit@0.4.9':
     resolution: {integrity: sha512-uI1Gk4rfc6qCAK+5m5o3d5HCNVPpnGYi+RlGnLuWn6j9XNcvuP1MiZrgEMyXvpbQHEN3N4mcfUswIPc8XnBvsg==}
@@ -6875,7 +6875,7 @@ snapshots:
       - rollup
       - supports-color
 
-  '@vesperjs/shared@0.16.0(@vue/reactivity@3.5.46)':
+  '@vesperjs/shared@0.17.0(@vue/reactivity@3.5.46)':
     dependencies:
       '@formkit/tempo': 1.6.0
       '@vue/reactivity': 3.5.46
