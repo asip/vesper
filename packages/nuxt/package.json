@@ -1,12 +1,17 @@
 {
   "name": "@vesperjs/nuxt",
   "version": "0.16.0",
+  "description": "Vesper Nuxt Layer",
   "keywords": [
     "nuxt",
     "vue.js"
   ],
+  "homepage": "https://github.com/asip/vesper#readme",
+  "bugs": {
+    "url": "https://github.com/asip/vesper/issues"
+  },
   "license": "MIT",
-  "author": "Yasumada Ashida",
+  "author": "Yasumada Ashida <ys.ashida@gmail.com>",
   "repository": {
     "type": "git",
     "url": "https://github.com/asip/vesper"
@@ -34,7 +39,7 @@
     "@nuxtjs/i18n": "^10.7.0",
     "@types/node": "^24.19.4 || ^26.6.11",
     "@vesperjs/shared": "0.16.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-typegen": "^2.3.2",
     "nuxt": "^4.5.2",
     "ofetch": "^1.5.1",

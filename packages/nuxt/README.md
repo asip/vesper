@@ -4,11 +4,11 @@ This is Vesper for Nuxt.
 
 ## Introduction
 
-``` bash
+```bash
 pnpm i @vesperjs/nuxt @vesperjs/shared
 ```
 
-``` nuxt.config.ts
+```nuxt.config.ts
 import { defineNuxtConfig } from 'nuxt/config'
 
 export default defineNuxtConfig({
