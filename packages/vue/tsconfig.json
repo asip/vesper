@@ -6,6 +6,8 @@
     "target": "ESNext",
     "moduleResolution": "bundler",
     "esModuleInterop": true,
+    "declaration": true,
+    "emitDeclarationOnly": true,
     "strictFunctionTypes": false,
     "rootDir": "src",
     "outDir": "./dist",

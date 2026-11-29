@@ -1,2 +1,2 @@
 minimumReleaseAgeExclude:
-  - '@vesperjs/shared@0.17.0'
+  - '@vesperjs/shared@0.17.1'
