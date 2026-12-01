@@ -20,27 +20,27 @@ export const useElement = function <EL extends Element>(
         get() {
           track()
           if (dataAttrProp) {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            return el && 'dataset' in el && dataAttrProp in (el.dataset as any) // eslint-disable-next-line @typescript-eslint/no-explicit-any
+            // oxlint-disable-next-line @typescript-eslint/no-explicit-any
+            return el && 'dataset' in el && dataAttrProp in (el.dataset as any) // oxlint-disable-next-line @typescript-eslint/no-explicit-any
               ? ((el.dataset as any)[dataAttrProp] as string)
               : undefined
           } else {
             return el && prop in el
-              ? // eslint-disable-next-line @typescript-eslint/no-explicit-any
+              ? // oxlint-disable-next-line @typescript-eslint/no-explicit-any
                 ((el as any)[prop] as string)
               : undefined
           }
         },
         set(value: string | null | undefined) {
           if (dataAttrProp) {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+            // oxlint-disable-next-line @typescript-eslint/no-explicit-any
             if (el && 'dataset' in el && dataAttrProp in (el.dataset as any)) {
-              // eslint-disable-next-line @typescript-eslint/no-explicit-any
+              // oxlint-disable-next-line @typescript-eslint/no-explicit-any
               ;(el.dataset as any)[dataAttrProp] = value ?? ''
             }
           } else {
             if (el && prop in el) {
-              // eslint-disable-next-line @typescript-eslint/no-explicit-any
+              // oxlint-disable-next-line @typescript-eslint/no-explicit-any
               ;(el as any)[prop] = value ?? ''
             }
           }

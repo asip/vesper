@@ -9,10 +9,10 @@ import { useOFetch } from './use-ofetch'
 type KeysOf<T> = Array<T extends T ? (keyof T extends string ? keyof T : never) : never>
 
 type PickFrom<T, K extends Array<string>> =
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   T extends Array<any>
     ? T
-    : // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    : // oxlint-disable-next-line @typescript-eslint/no-explicit-any
       T extends Record<string, any>
       ? keyof T extends K[number]
         ? T
@@ -22,7 +22,7 @@ type PickFrom<T, K extends Array<string>> =
       : T
 
 interface SearchParams {
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   [key: string]: any
 }
 
@@ -30,24 +30,24 @@ export type QueryApiOptions = {
   method?: 'get' | 'query'
   key?: MaybeRefOrGetter<string>
   query?: SearchParams
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   body?: Record<string, any> | FormData
   token?: string | null
   baseURL?: string | null
   signal?: AbortSignal
   retry?: number | false
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   retryDelay?: number | ((context: FetchContext<any, 'json'>) => number)
   retryStatusCodes?: number[]
   timeout?: number
   onRequestError?: ({ error }: { error: Error }) => void
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   onResponseError?: ({ response }: { response: FetchResponse<any> }) => void
   fresh?: boolean
   cache?: boolean
 }
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
+// oxlint-disable-next-line @typescript-eslint/no-explicit-any
 export const useQueryApi = async function <T = unknown, E = any>(
   url: string,
   options?: QueryApiOptions,
@@ -84,7 +84,7 @@ export const useQueryApi = async function <T = unknown, E = any>(
 
   if (options?.token) headers.Authorization = `Bearer ${options.token}`
 
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   const queryOptions: FetchOptions<'json', any> = {
     baseURL: options?.baseURL ?? baseUrl.value,
     headers,

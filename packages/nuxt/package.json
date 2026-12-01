@@ -30,7 +30,7 @@
     "build": "nuxt build .playground",
     "generate": "nuxt generate .playground",
     "preview": "nuxt preview .playground",
-    "lint": "eslint .",
+    "lint": "oxlint && eslint --fix .",
     "fmt": "oxfmt"
   },
   "devDependencies": {
@@ -40,10 +40,12 @@
     "@types/node": "^24.19.4 || ^26.6.11",
     "@vesperjs/shared": "0.17.1",
     "eslint": "^10.16.0",
+    "eslint-plugin-oxlint": "^1.96.0",
     "eslint-typegen": "^2.3.2",
     "nuxt": "^4.5.2",
     "ofetch": "^1.5.1",
     "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "typescript": "^6.0.3 || ^7.0.2",
     "vue-i18n": "^11.4.24"
   },

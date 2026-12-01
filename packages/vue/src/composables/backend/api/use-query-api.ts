@@ -8,30 +8,30 @@ import { useHttpHeaders } from './use-http-headers'
 import { useApiConfig } from './use-api-config'
 import { useOFetch } from './use-ofetch'
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
+// oxlint-disable-next-line @typescript-eslint/no-explicit-any
 type SearchParams = Record<string, any>
 
 export interface QueryApiOptions {
   method?: 'get' | 'query'
   query?: SearchParams
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   body?: Record<string, any> | FormData
   token?: string | null | undefined
   baseURL?: string | null | undefined
   signal?: AbortSignal
   retry?: number | false
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   retryDelay?: number | ((context: FetchContext<any, 'json'>) => number)
   retryStatusCodes?: number[]
   timeout?: number
   onRequestError?: ({ error }: { error: Error }) => void
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   onResponseError?: ({ response }: { response: FetchResponse<any> }) => void
   fresh?: boolean
   cache?: boolean
 }
 
-// eslint-disable-next-line
+// oxlint-disable-next-line
 export const useQueryApi = async function <T = unknown, E = any>(
   url: string,
   options?: QueryApiOptions,

@@ -8,17 +8,17 @@ import { useOFetch } from './use-ofetch'
 
 export interface MutationApiOptions {
   method: 'post' | 'put' | 'delete'
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   body?: Record<string, any> | FormData
   token?: string | null
   baseURL?: string | null
   retry?: number | false
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   retryDelay?: number | ((context: FetchContext<any, 'json'>) => number)
   retryStatusCodes?: number[]
   timeout?: number
   onRequestError?: ({ error }: { error: Error }) => void
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   onResponseError?: ({ response }: { response: FetchResponse<any> }) => void
 }
 
@@ -28,7 +28,7 @@ export interface MutationApiOptions {
  * @param options
  * @returns
  */
-// eslint-disable-next-line
+// oxlint-disable-next-line
 export const useMutationApi = async function <T = unknown, E = any>(
   url: string,
   options: MutationApiOptions,

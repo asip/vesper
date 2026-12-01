@@ -34,6 +34,6 @@ export interface CookieAttributes {
    * An attribute which will be serialized, conformably to RFC 6265
    * section 5.2.
    */
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line @typescript-eslint/no-explicit-any
   [property: string]: any
 }

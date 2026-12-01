@@ -28,7 +28,7 @@
     "build": "tsdown",
     "dev": "tsdown --watch",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint --fix './src/**/*.{js,ts}'",
+    "lint": "(oxlint || true) && eslint --fix './src/**/*.{js,ts}'",
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check"
   },
@@ -38,7 +38,10 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.16.0",
+    "eslint-plugin-oxlint": "^1.96.0",
+    "jiti": "^2.7.0",
     "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "tsdown": "^0.23.7",
     "typescript": "^6.0.3 || ^7.0.2",
     "typescript-eslint": "^8.74.0"

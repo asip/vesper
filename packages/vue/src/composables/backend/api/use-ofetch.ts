@@ -5,7 +5,7 @@ import type { FetchOptions, FetchError } from 'ofetch'
 
 import type { AsyncDataRequestStatus } from '~/types'
 
-// eslint-disable-next-line
+// oxlint-disable-next-line
 export const useOFetch = async function <T = unknown, E = any>(
   url: string,
   options?: FetchOptions<'json'>,

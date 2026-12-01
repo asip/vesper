@@ -2,7 +2,7 @@ import type { AsyncDataRequestStatus } from 'nuxt/app'
 
 import type { $Fetch, FetchOptions, FetchError } from 'ofetch'
 
-// eslint-disable-next-line
+// oxlint-disable-next-line
 export const useOFetch = async function <T = unknown, E = any>(
   url: string,
   options?: FetchOptions<'json'>,
