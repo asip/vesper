@@ -3,8 +3,8 @@ import { parse, format } from '@formkit/tempo'
 import { useLocale } from './use-locale'
 
 export const useDatetime = function (fmt = 'YYYY/MM/DD HH:mm'): {
-  upDTL: (datetime: string | null) => string | null
-  downDTL: (datetime: string | null) => string
+  toDTL: (datetime: string | null) => string | null
+  fromDTL: (datetime: string | null) => string
   toISO8601: (datetime: string) => string
   formatDT: (datetime: string | null, fmt: string) => string
 } {
@@ -24,11 +24,11 @@ export const useDatetime = function (fmt = 'YYYY/MM/DD HH:mm'): {
     return format(parseDT(datetime, fmtISO8601), fmt, locale.value)
   }
 
-  const upDTL = (datetime: string | null): string | null => {
+  const toDTL = (datetime: string | null): string | null => {
     return datetime ? toISO8601(datetime) : null
   }
 
-  const downDTL = (datetime: string | null): string => {
+  const fromDTL = (datetime: string | null): string => {
     return datetime ? fromISO8601(datetime) : ''
   }
 
@@ -36,5 +36,5 @@ export const useDatetime = function (fmt = 'YYYY/MM/DD HH:mm'): {
     return datetime ? format(parseDT(datetime, fmt), fmtDT, locale.value) : ''
   }
 
-  return { upDTL, downDTL, toISO8601, formatDT }
+  return { toDTL, fromDTL, toISO8601, formatDT }
 }
