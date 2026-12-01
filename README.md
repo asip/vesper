@@ -16,16 +16,6 @@ This might be a collection of composables and types designed to assist with mode
 
 <https://github.com/asip/vesper-rails>
 
-## App that use Vesper
-
-Vesper Vue
-
-<https://github.com/asip/easel-legacy>
-
-Vesper Nuxt Layer
-
-<https://github.com/asip/easel-front>
-
 ## Composables
 
 ### useConfig (vue only)
