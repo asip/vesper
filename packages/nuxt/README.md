@@ -17,3 +17,13 @@ export default defineNuxtConfig({
   ...
 })
 ```
+
+## Locales
+
+### JS/TS
+
+https://github.com/asip/vesper/tree/main/packages/nuxt/src/i18n/locales
+
+### JSON
+
+https://github.com/asip/vesper/tree/main/packages/nuxt/src/i18n/locales/json

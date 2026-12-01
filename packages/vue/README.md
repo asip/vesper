@@ -7,3 +7,13 @@ This is Vesper for Vue.js.
 ```bash
 pnpm i @vesperjs/vue
 ```
+
+## Locales
+
+### JS/TS
+
+https://github.com/asip/vesper/tree/main/packages/vue/src/i18n/locales
+
+### JSON
+
+https://github.com/asip/vesper/tree/main/packages/vue/src/i18n/locales/json
