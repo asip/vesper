@@ -10,12 +10,12 @@ export const useOFetch = async function <T = unknown, E = any>(
   data: Ref<T | undefined>
   error: Ref<FetchError<E> | undefined>
   status: Ref<AsyncDataRequestStatus>
-  pending: ComputedRef<boolean>
+  pending: Ref<boolean>
 }> {
   const { $api } = useNuxtApp()
 
   const status = ref<AsyncDataRequestStatus>('pending')
-  const pending = computed(() => status.value === 'pending')
+  const pending = ref<boolean>(true)
 
   const data = ref<T>()
   const error = ref<FetchError<E>>()
@@ -26,6 +26,8 @@ export const useOFetch = async function <T = unknown, E = any>(
   } catch (err: unknown) {
     error.value = err as FetchError<E>
     status.value = 'error'
+  } finally {
+    pending.value = false
   }
 
   return { data, error, status, pending }
