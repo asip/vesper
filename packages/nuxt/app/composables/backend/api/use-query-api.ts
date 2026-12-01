@@ -53,19 +53,19 @@ export const useQueryApi = async function <T = unknown, E = any>(
   options?: QueryApiOptions,
 ): Promise<
   | {
-      token: string | null | undefined
-      data: PickFrom<T, KeysOf<T>> | undefined
-      error: (E extends Error | NuxtError<unknown> ? E : NuxtError<E>) | undefined
+      token: Ref<string | null | undefined>
+      data: Ref<PickFrom<T, KeysOf<T>> | undefined>
+      error: Ref<(E extends Error | NuxtError<unknown> ? E : NuxtError<E>) | undefined>
       refresh: (opts?: never) => Promise<void>
-      status: AsyncDataRequestStatus
-      pending: boolean
+      status: Ref<AsyncDataRequestStatus>
+      pending: Ref<boolean>
     }
   | {
-      token: string | null | undefined
-      data: T | undefined
-      error: FetchError<E> | undefined
-      status: AsyncDataRequestStatus
-      pending: boolean
+      token: Ref<string | null | undefined>
+      data: Ref<T | undefined>
+      error: Ref<FetchError<E> | undefined>
+      status: Ref<AsyncDataRequestStatus>
+      pending: Ref<boolean>
       refresh?: undefined
     }
 > {
@@ -127,22 +127,22 @@ export const useQueryApi = async function <T = unknown, E = any>(
     if (fresh) await refresh()
 
     return {
-      token: tokenRef.value,
-      data: data.value,
-      error: error.value,
+      token: tokenRef,
+      data: data,
+      error: error,
       refresh,
-      status: status.value,
-      pending: pending.value,
+      status: status,
+      pending: pending,
     }
   } else {
     const { data, error, status, pending } = await useOFetch<T, E>(url, queryOptions)
 
     return {
-      token: tokenRef.value,
-      data: data.value,
-      error: error.value,
-      status: status.value,
-      pending: pending.value,
+      token: tokenRef,
+      data: data,
+      error: error,
+      status: status,
+      pending: pending,
     }
   }
 }

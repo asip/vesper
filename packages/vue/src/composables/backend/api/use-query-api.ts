@@ -1,4 +1,4 @@
-import { ref } from '@vue/reactivity'
+import { ref, type Ref } from '@vue/reactivity'
 
 import type { FetchContext, FetchOptions, FetchError, FetchResponse } from 'ofetch'
 
@@ -36,11 +36,11 @@ export const useQueryApi = async function <T = unknown, E = any>(
   url: string,
   options?: QueryApiOptions,
 ): Promise<{
-  token: string | null | undefined
-  data: T | undefined
-  error: FetchError<E> | undefined
-  status: AsyncDataRequestStatus
-  pending: boolean
+  token: Ref<string | null | undefined>
+  data: Ref<T | undefined>
+  error: Ref<FetchError<E> | undefined>
+  status: Ref<AsyncDataRequestStatus>
+  pending: Ref<boolean>
 }> {
   const { commonHeaders } = useHttpHeaders()
   const { baseURL: baseUrl } = useApiConfig()
@@ -88,10 +88,10 @@ export const useQueryApi = async function <T = unknown, E = any>(
   const { data, error, status, pending } = await useOFetch<T, E>(url, queryOptions)
 
   return {
-    token: tokenRef.value,
-    data: data.value,
-    error: error.value,
-    status: status.value,
-    pending: pending.value,
+    token: tokenRef,
+    data: data,
+    error: error,
+    status: status,
+    pending: pending,
   }
 }
