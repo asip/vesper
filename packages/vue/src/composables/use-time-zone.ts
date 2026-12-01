@@ -20,8 +20,8 @@ interface TZOptions {
 export const useTimeZone = function (fmtDT = 'YYYY/MM/DD HH:mm'): {
   timeZone: ComputedRef<TimeZone>
   tzOptions: ComputedRef<TZOptions[]>
-  upTZ: (datetime: string | null) => string
-  downTZ: (datetime: string | null) => string
+  toClientTZ: (datetime: string | null) => string
+  toServerTZ: (datetime: string | null) => string
   formatWithTZ: (datetime: string | null, fmt: string) => string
 } {
   const { locale } = useLocale()
@@ -47,7 +47,7 @@ export const useTimeZone = function (fmtDT = 'YYYY/MM/DD HH:mm'): {
     return tzDate(toISO8601(datetime), timeZone.value.client)
   }
 
-  const upTZ = (datetime: string | null): string => {
+  const toClientTZ = (datetime: string | null): string => {
     return timeZone.value.client === timeZone.value.server
       ? (datetime ?? '')
       : datetime
@@ -60,7 +60,7 @@ export const useTimeZone = function (fmtDT = 'YYYY/MM/DD HH:mm'): {
         : ''
   }
 
-  const downTZ = (datetime: string | null): string => {
+  const toServerTZ = (datetime: string | null): string => {
     return timeZone.value.client === timeZone.value.server
       ? (datetime ?? '')
       : datetime
@@ -86,5 +86,5 @@ export const useTimeZone = function (fmtDT = 'YYYY/MM/DD HH:mm'): {
         : ''
   }
 
-  return { timeZone, tzOptions, upTZ, downTZ, formatWithTZ }
+  return { timeZone, tzOptions, toClientTZ, toServerTZ, formatWithTZ }
 }
