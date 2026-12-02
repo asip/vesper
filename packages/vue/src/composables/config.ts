@@ -1,6 +1,6 @@
 import type { Ref } from '@vue/reactivity'
 
-import { useConfigStore } from '~/stores/use-config-store'
+import { useConfigStore } from '~/stores/config-store'
 
 export const useConfig = function (): {
   baseURL: Ref<string | undefined>

@@ -13,4 +13,4 @@ export {
 export { useExternalErrors } from './error'
 
 export { useApi } from './use-api'
-export { useApiError, type UseApiErrorCallerType } from './use-api-error'
+export { useApiError, type UseApiErrorCallerType } from './api-error'

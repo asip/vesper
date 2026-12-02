@@ -1,5 +1,5 @@
-import { useLocale } from '../../use-locale'
-import { useTimeZone } from '../../use-time-zone'
+import { useLocale } from '../../locale'
+import { useTimeZone } from '../../time-zone'
 
 export const useHttpHeaders = function (): {
   commonHeaders: Ref<Record<string, string>, Record<string, string>>

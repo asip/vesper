@@ -2,9 +2,9 @@ import { useAsyncData, useNuxtApp, type NuxtError, type AsyncDataRequestStatus }
 
 import type { $Fetch, FetchContext, FetchError, FetchOptions, FetchResponse } from 'ofetch'
 
-import { useHttpHeaders } from './use-http-headers'
-import { useApiConfig } from './use-api-config'
-import { useOFetch } from './use-ofetch'
+import { useHttpHeaders } from './http-headers'
+import { useApiConfig } from './api-config'
+import { useOFetch } from './ofetch'
 
 type KeysOf<T> = Array<T extends T ? (keyof T extends string ? keyof T : never) : never>
 

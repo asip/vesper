@@ -1,8 +1,8 @@
 import { computed, type ComputedRef, type WritableComputedRef } from '@vue/reactivity'
 
-import { useBrowserLocale } from './browser/use-browser-locale'
+import { useBrowserLocale } from './browser/browser-locale'
 
-import { useI18nGlobal } from './use-i18n-global'
+import { useI18nGlobal } from './i18n-global'
 
 export const useLocale = function (): {
   locale: WritableComputedRef<string>

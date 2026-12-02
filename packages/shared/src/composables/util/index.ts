@@ -1,1 +1,1 @@
-export { useDateUtil } from './use-date-util'
+export { useDateUtil } from './date-util'

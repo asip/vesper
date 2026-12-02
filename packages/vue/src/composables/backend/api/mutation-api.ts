@@ -4,9 +4,9 @@ import type { FetchContext, FetchOptions, FetchError, FetchResponse } from 'ofet
 
 import type { AsyncDataRequestStatus } from '~/types'
 
-import { useHttpHeaders } from './use-http-headers'
-import { useApiConfig } from './use-api-config'
-import { useOFetch } from './use-ofetch'
+import { useHttpHeaders } from './http-headers'
+import { useApiConfig } from './api-config'
+import { useOFetch } from './ofetch'
 
 export interface MutationApiOptions {
   method: 'post' | 'put' | 'delete'

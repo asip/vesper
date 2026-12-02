@@ -1,1 +1,1 @@
-export { useElement } from './use-element'
+export { useElement } from './element'

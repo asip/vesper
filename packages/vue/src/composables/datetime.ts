@@ -1,6 +1,6 @@
 import { parse, format } from '@formkit/tempo'
 
-import { useLocale } from './use-locale'
+import { useLocale } from './locale'
 
 export const useDatetime = function (fmt = 'YYYY/MM/DD HH:mm'): {
   toDTL: (datetime: string | null) => string | null

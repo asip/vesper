@@ -1,9 +1,11 @@
-import { useRuntimeConfig } from 'nuxt/app'
+import { computed, type ComputedRef } from '@vue/reactivity'
 
 import { format, tzDate } from '@formkit/tempo'
 
-import { useLocale } from './use-locale'
-import { useDatetime } from './use-datetime'
+import { useConfigStore } from '~/stores/config-store'
+
+import { useLocale } from './locale'
+import { useDatetime } from './datetime'
 
 interface TimeZone {
   client: string
@@ -22,17 +24,15 @@ export const useTimeZone = function (fmtDT = 'YYYY/MM/DD HH:mm'): {
   toServerTZ: (datetime: string | null) => string
   formatWithTZ: (datetime: string | null, fmt: string) => string
 } {
-  const runtimeConfig = useRuntimeConfig()
   const { locale } = useLocale()
   const { toISO8601, formatDT } = useDatetime(fmtDT)
-
-  const serverTZ = runtimeConfig.public.timeZone as string
+  const { serverTZ } = useConfigStore()
 
   const clientTZ = computed<string>(() => Intl.DateTimeFormat().resolvedOptions().timeZone)
 
   const timeZone = computed<TimeZone>(() => ({
     client: clientTZ.value,
-    server: serverTZ ? serverTZ : clientTZ.value,
+    server: serverTZ.value ? serverTZ.value : clientTZ.value,
   }))
 
   const tzOptions = computed<TZOptions[]>(() =>

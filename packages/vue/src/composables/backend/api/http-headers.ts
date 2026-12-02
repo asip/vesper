@@ -1,6 +1,6 @@
 import { computed, type ComputedRef } from '@vue/reactivity'
-import { useLocale } from '../../use-locale'
-import { useTimeZone } from '../../use-time-zone'
+import { useLocale } from '../../locale'
+import { useTimeZone } from '../../time-zone'
 
 export const useHttpHeaders = function (): {
   commonHeaders: ComputedRef<Record<string, string>>
