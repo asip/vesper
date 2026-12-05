@@ -21,8 +21,8 @@ importers:
         specifier: ^1.1.0
         version: 1.1.0(nanostores@1.5.5)(vue@3.5.47(typescript@6.0.3))
       '@vesperjs/shared':
-        specifier: 0.18.0
-        version: 0.18.0(@vue/reactivity@3.5.47)
+        specifier: 0.18.1
+        version: 0.18.1(@vue/reactivity@3.5.47)
       '@vue/reactivity':
         specifier: ^3.5.47 || ^3.6.0-rc.18
         version: 3.5.47
@@ -652,10 +652,10 @@ packages:
     resolution: {integrity: sha512-XSZmOtMUbWCBIM+2BK134FyMFxmll1mW2mPLk/PSwYQYzGIPMgJAqL929U4qXVizLv7Xq5b7r41/o7Ombuwk0g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@vesperjs/shared@0.18.0':
-    resolution: {integrity: sha512-f3nyeAyWNtUh2EN9BnLCVtJaa9wlR2XQr4Pt9vvAEV/Gz5bFQIiC09TeHiiMcffMoqJ79s5fM2fJEwuJ/INXJA==}
+  '@vesperjs/shared@0.18.1':
+    resolution: {integrity: sha512-Bq5w1yz60kBBpIaK3N2Qt9nwMgo034gWCvLAP0m6FEtF9NRNka+HmxqouH5ScuPImi4v/ZzIfvehomUW2274Gw==}
     peerDependencies:
-      '@vue/reactivity': ^3.5.46 || ^3.6.0-rc.17
+      '@vue/reactivity': ^3.5.47 || ^3.6.0-rc.18
 
   '@vue/compiler-core@3.5.47':
     resolution: {integrity: sha512-xbUKXtPx9xM48gdpGatozxMydqwwCxwa3N3HRH2bsDwlwgwVPPAY5Of7Zjn9tRuf1bQi9IrNEUvfriA7xYALhA==}
@@ -1618,7 +1618,7 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       eslint-visitor-keys: 5.0.1
 
-  '@vesperjs/shared@0.18.0(@vue/reactivity@3.5.47)':
+  '@vesperjs/shared@0.18.1(@vue/reactivity@3.5.47)':
     dependencies:
       '@formkit/tempo': 1.6.0
       '@vue/reactivity': 3.5.47
