@@ -52,7 +52,7 @@
     "oxlint": "^1.97.0",
     "tsdown": "^0.23.8",
     "typescript": "^6.0.3 || ^7.0.2",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.75.0"
   },
   "peerDependencies": {
     "@vue/reactivity": "^3.5.47 || ^3.6.0-rc.18",
