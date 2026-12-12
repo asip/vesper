@@ -37,7 +37,7 @@
     "@formkit/tempo": "^1.6.0",
     "@nuxt/eslint": "^1.17.0",
     "@nuxtjs/i18n": "^10.8.0",
-    "@types/node": "^24.19.4 || ^26.6.11",
+    "@types/node": "^24.19.5 || ^26.6.12",
     "@vesperjs/shared": "0.18.1",
     "eslint": "^10.16.0",
     "eslint-plugin-oxlint": "^1.97.0",
@@ -47,9 +47,9 @@
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "typescript": "^6.0.3 || ^7.0.2",
-    "vue-i18n": "^11.4.27"
+    "vue-i18n": "^11.4.29"
   },
   "peerDependencies": {
-    "vue": "^3.5.47 || ^3.6.0-rc.18"
+    "vue": "^3.5.47 || ^3.6.0-rc.19"
   }
 }

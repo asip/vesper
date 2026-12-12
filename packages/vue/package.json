@@ -40,7 +40,7 @@
     "js-cookie": "^3.0.8",
     "nanostores": "^1.5.5",
     "ofetch": "^1.5.1",
-    "vue-i18n": "^11.4.27"
+    "vue-i18n": "^11.4.29"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -50,14 +50,14 @@
     "jiti": "^2.7.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "tsdown": "^0.23.9",
+    "tsdown": "^0.23.10",
     "typescript": "^6.0.3 || ^7.0.2",
     "typescript-eslint": "^8.75.0"
   },
   "peerDependencies": {
-    "@vue/reactivity": "^3.5.47 || ^3.6.0-rc.18",
-    "@vue/runtime-core": "^3.5.47 || ^3.6.0-rc.18",
-    "@vue/runtime-dom": "^3.5.47 || ^3.6.0-rc.18",
-    "vue": "^3.5.47 || ^3.6.0-rc.18"
+    "@vue/reactivity": "^3.5.47 || ^3.6.0-rc.19",
+    "@vue/runtime-core": "^3.5.47 || ^3.6.0-rc.19",
+    "@vue/runtime-dom": "^3.5.47 || ^3.6.0-rc.19",
+    "vue": "^3.5.47 || ^3.6.0-rc.19"
   }
 }
