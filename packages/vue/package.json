@@ -45,7 +45,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/js-cookie": "^3.0.6",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-oxlint": "^1.97.0",
     "jiti": "^2.7.0",
     "oxfmt": "^0.82.0",
