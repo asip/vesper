@@ -40,14 +40,14 @@
     "@types/node": "^24.19.5 || ^26.6.12",
     "@vesperjs/shared": "0.18.1",
     "eslint": "^10.17.0",
-    "eslint-plugin-oxlint": "^1.97.0",
+    "eslint-plugin-oxlint": "^1.98.0",
     "eslint-typegen": "^2.3.2",
     "nuxt": "^4.5.2",
     "ofetch": "^1.5.1",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "typescript": "^6.0.3 || ^7.0.2",
-    "vue-i18n": "^11.5.0"
+    "vue-i18n": "^11.5.1"
   },
   "peerDependencies": {
     "vue": "^3.5.47 || ^3.6.0-rc.19"
