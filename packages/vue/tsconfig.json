@@ -2,10 +2,9 @@
   "compilerOptions": {
     "forceConsistentCasingInFileNames": true,
     "strict": true,
-    "module": "ESNext",
-    "target": "ESNext",
+    "module": "esnext",
+    "target": "esnext",
     "moduleResolution": "bundler",
-    "esModuleInterop": true,
     "declaration": true,
     "emitDeclarationOnly": true,
     "strictFunctionTypes": false,
