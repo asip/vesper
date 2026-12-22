@@ -1,6 +1,6 @@
 # Vesper
 
-Vesper is a framework built on Vue.js and Nuxt for rapid model-driven development.
+Vesper is a frontend framework built on Vue.js and Nuxt for rapid model-driven development.
 
 This might be a collection of composables and types designed to assist with model-driven development.
 
