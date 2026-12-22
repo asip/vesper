@@ -23,11 +23,11 @@ export default defineNuxtConfig({
 
 ### JS/TS
 
-https://github.com/asip/vesper/tree/main/packages/nuxt/src/i18n/locales
+https://github.com/asip/vesper/tree/main/packages/nuxt/i18n/locales
 
 ### JSON
 
-https://github.com/asip/vesper/tree/main/packages/nuxt/src/i18n/locales/json
+https://github.com/asip/vesper/tree/main/packages/nuxt/i18n/locales/json
 
 ## App that use Vesper
 
