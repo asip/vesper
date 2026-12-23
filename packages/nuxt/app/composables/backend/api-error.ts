@@ -72,7 +72,7 @@ export const useApiError = function <
     error: NuxtError<BackendErrorsResource<BER>> | FetchError<BackendErrorsResource<BER>>,
   ): void {
     clearBackendErrorInfo()
-    setupFunc()
+    setupFn()
     info.value.status = error.status
     if (off.value) {
       switch (error.status) {
@@ -157,7 +157,7 @@ export const useApiError = function <
     if (func) otherError = func
   }
 
-  let setupFunc = () => {
+  let setupFn = () => {
     onUnauthorized()
     onNotFound()
     onUnprocessableContent()
@@ -165,7 +165,7 @@ export const useApiError = function <
   }
 
   const setup = (func: () => void) => {
-    setupFunc = func
+    setupFn = func
   }
 
   return {
