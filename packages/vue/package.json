@@ -40,7 +40,7 @@
     "js-cookie": "^3.0.8",
     "nanostores": "^1.5.5",
     "ofetch": "^1.5.1",
-    "vue-i18n": "^11.5.3"
+    "vue-i18n": "^11.6.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -50,7 +50,7 @@
     "jiti": "^2.7.0",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
-    "tsdown": "^0.23.11",
+    "tsdown": "^0.23.12",
     "typescript": "^6.0.3 || ^7.1.2",
     "typescript-eslint": "^8.77.0"
   },
