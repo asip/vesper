@@ -47,6 +47,6 @@
     "typescript-eslint": "^8.77.0"
   },
   "peerDependencies": {
-    "@vue/reactivity": "^3.5.48 || ^3.6.0-rc.20"
+    "@vue/reactivity": "^3.5.48 || ^3.6.0-rc.21"
   }
 }

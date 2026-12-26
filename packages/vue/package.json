@@ -55,9 +55,9 @@
     "typescript-eslint": "^8.77.0"
   },
   "peerDependencies": {
-    "@vue/reactivity": "^3.5.48 || ^3.6.0-rc.20",
-    "@vue/runtime-core": "^3.5.48 || ^3.6.0-rc.20",
-    "@vue/runtime-dom": "^3.5.48 || ^3.6.0-rc.20",
-    "vue": "^3.5.48 || ^3.6.0-rc.20"
+    "@vue/reactivity": "^3.5.48 || ^3.6.0-rc.21",
+    "@vue/runtime-core": "^3.5.48 || ^3.6.0-rc.21",
+    "@vue/runtime-dom": "^3.5.48 || ^3.6.0-rc.21",
+    "vue": "^3.5.48 || ^3.6.0-rc.21"
   }
 }
