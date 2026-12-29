@@ -36,7 +36,7 @@ export const useApiError = function <
   onUnprocessableContent: (func?: (error: FetchError<BackendErrorsResource<BER>>) => void) => void
   onOtherError: (func?: (error: FetchError<BackendErrorsResource<BER>>) => void) => void
   caller?: UseApiErrorCallerType
-  setup: (func: () => void) => void
+  extend: (func: () => void) => void
   off: Ref<boolean, boolean>
   reload: () => void
 } {
@@ -59,7 +59,7 @@ export const useApiError = function <
 
   const setError = function (error: FetchError<BackendErrorsResource<BER>>): void {
     clearBackendErrorInfo()
-    setupFn()
+    extendFn()
     info.value.status = error.status
     if (off.value) {
       switch (error.status) {
@@ -128,15 +128,15 @@ export const useApiError = function <
     if (func) otherError = func
   }
 
-  let setupFn = () => {
+  let extendFn = () => {
     onUnauthorized()
     onNotFound()
     onUnprocessableContent()
     onOtherError()
   }
 
-  const setup = (func: () => void) => {
-    setupFn = func
+  const extend = (func: () => void) => {
+    extendFn = func
   }
 
   const reload = (): void => {
@@ -154,7 +154,7 @@ export const useApiError = function <
     onUnprocessableContent,
     onOtherError,
     caller,
-    setup,
+    extend,
     off,
     reload,
   }
