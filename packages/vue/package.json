@@ -40,7 +40,7 @@
     "js-cookie": "^3.0.8",
     "nanostores": "^1.5.5",
     "ofetch": "^1.5.1",
-    "vue-i18n": "^11.7.2"
+    "vue-i18n": "^11.7.3"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -52,7 +52,7 @@
     "oxlint": "^1.100.0",
     "tsdown": "^0.23.13",
     "typescript": "^6.0.3 || ^7.1.2",
-    "typescript-eslint": "^8.77.0"
+    "typescript-eslint": "^8.79.0"
   },
   "peerDependencies": {
     "@vue/reactivity": "^3.5.48 || ^3.6.0-rc.21",
